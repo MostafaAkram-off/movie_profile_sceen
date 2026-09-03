@@ -1,16 +1,37 @@
-# movie_profile_sceen
+# Movie App – Profile & Edit Profile Screens
 
-A new Flutter project.
+A Flutter UI implementation of a movie app's profile flow: a profile screen with a watch-list / history tab bar, and an edit-profile screen with an avatar picker bottom sheet.
 
-## Getting Started
+Built as a UI practice task during the Route Academy Flutter diploma. No backend; all data is static.
 
-This project is a starting point for a Flutter application.
+## Screens
 
-A few resources to get you started if this is your first Flutter project:
+- **Profile** – avatar, name, wish-list and history counters, `TabBar` + `TabBarView` for Watch List / History, navigation to Edit Profile
+- **Edit Profile** – name and phone fields, avatar picker in a bottom sheet (9 avatar options with selection state), reset-password / delete-account / update-data actions
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+<!-- Add screenshots here:
+| Profile | Edit Profile | Avatar picker |
+|---|---|---|
+| ![](screenshots/profile.png) | ![](screenshots/edit.png) | ![](screenshots/avatar.png) |
+-->
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project structure
+
+```
+lib/
+├── app_assets/
+│   ├── app_color.dart     # colour palette
+│   └── app_images.dart    # asset paths
+├── profile_screen.dart
+├── edit_profile.dart
+└── main.dart              # named routes
+```
+
+## Run
+
+```bash
+git clone https://github.com/MostafaAkram-off/movie_profile_screen.git
+cd movie_profile_screen
+flutter pub get
+flutter run
+```
